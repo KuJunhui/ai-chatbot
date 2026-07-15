@@ -3,11 +3,11 @@ version: '3.8'
 services:
   postgres:
     image: postgres:16.8
-    container_name: llm-practice-postgres
+    container_name: ai-chatbot-postgres
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: llm_practice
+      POSTGRES_DB: ai_chatbot
     ports:
       - "5432:5432"
     volumes:
@@ -15,7 +15,7 @@ services:
 
   redis:
     image: redis:7.4-alpine
-    container_name: llm-practice-redis
+    container_name: ai-chatbot-redis
     restart: always
     ports:
       - "6379:6379"
